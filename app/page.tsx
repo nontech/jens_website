@@ -120,6 +120,25 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Quote Section */}
+      <section className="bg-[#0A192F] py-12 lg:py-16" aria-label="Quote from Jens Marius Halvorsen">
+        <div className="mx-auto max-w-3xl px-6 text-center lg:px-8">
+          <span className="mx-auto mb-4 block text-6xl font-serif leading-none text-[#61DAFB] lg:text-7xl" aria-hidden>
+            &ldquo;
+          </span>
+          <blockquote>
+            <p className="text-xl font-bold leading-relaxed text-white sm:text-2xl lg:text-3xl">
+              &ldquo;We don&apos;t just solve problems. We build the architecture for resilience, allowing you to navigate life&apos;s inevitable complexities with grace.&rdquo;
+            </p>
+          </blockquote>
+          <div className="mt-6 flex items-center justify-center gap-4">
+            <span className="h-px w-12 flex-shrink-0 bg-[#61DAFB]" aria-hidden />
+            <cite className="text-base font-medium not-italic text-[#61DAFB] sm:text-lg">Jens Marius Halvorsen</cite>
+            <span className="h-px w-12 flex-shrink-0 bg-[#61DAFB]" aria-hidden />
+          </div>
+        </div>
+      </section>
+
       {/* Latest Insights Section */}
       <section id="insights" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
         <h2 className="mb-12 text-3xl font-bold text-gray-900">Latest Insights</h2>
@@ -516,6 +535,51 @@ export default function Home() {
               </div>
             </div>
           </article>
+        </div>
+      </section>
+
+      {/* Contact us Section */}
+      <section id="contact" className="border-t border-gray-100 bg-[#fafafa] py-20">
+        <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
+          <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+            Contact us
+          </h2>
+          <p className="mt-4 text-base leading-relaxed text-gray-600 sm:text-lg">
+            If you are struggling with severe depression, anxiety or trauma and would like to explore
+            treatment options, please discuss your situation and treatment options with me. I offer
+            a confidential, free, non-binding initial conversation to see if we&apos;re a good fit.
+          </p>
+          <h3 className="mt-12 text-xl font-bold uppercase tracking-wide text-gray-900">
+            Book an appointment
+          </h3>
+          <p className="mt-2 text-sm text-gray-600">
+            Select the type of consultation you would like to book.
+          </p>
+          <div className="mt-8 flex justify-center">
+            <article className="w-full max-w-sm overflow-hidden rounded-xl bg-white p-6 shadow-sm transition-shadow hover:shadow-md">
+              <div className="mb-4 flex justify-center">
+                <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-teal-100 text-teal-600">
+                  <svg
+                    className="h-7 w-7"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={1.75}
+                      d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <h4 className="text-lg font-semibold text-gray-900">Video consultation</h4>
+              <button className="mt-6 w-full rounded-lg bg-teal-50 px-4 py-2.5 text-sm font-medium text-teal-600 transition-colors hover:bg-teal-100">
+                Order
+              </button>
+            </article>
+          </div>
         </div>
       </section>
     </div>
