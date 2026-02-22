@@ -113,6 +113,108 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Latest Insights Section */}
+      <section id="insights" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+        <h2 className="mb-12 text-3xl font-bold text-gray-900">Latest Insights</h2>
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {/* Card 1 - Mindfulness Blog */}
+          <article className="overflow-hidden rounded-xl bg-white shadow-sm transition-shadow hover:shadow-md">
+            <div className="relative aspect-[4/3] w-full overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80"
+                alt="Person meditating by water"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              />
+            </div>
+            <div className="flex flex-col gap-3 p-6">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-semibold uppercase tracking-wide text-teal-600">Mindfulness</span>
+                <span className="text-sm text-gray-400">Oct 18</span>
+              </div>
+              <h3 className="text-lg font-bold leading-snug text-gray-900">
+                5 Simple Mindfulness Exercises for Busy Professionals
+              </h3>
+              <p className="text-sm leading-relaxed text-gray-500">
+                Discover practical techniques to ground yourself throughout the day without adding extra time to your schedule.
+              </p>
+              <a href="#" className="mt-2 self-start text-sm font-medium text-gray-900 underline-offset-4 hover:underline">
+                Read More
+              </a>
+            </div>
+          </article>
+
+          {/* Card 2 - Career Writeup */}
+          <article className="overflow-hidden rounded-xl bg-white shadow-sm transition-shadow hover:shadow-md">
+            <div className="relative aspect-[4/3] w-full overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"
+                alt="Professional at desk"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              />
+            </div>
+            <div className="flex flex-col gap-3 p-6">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-semibold uppercase tracking-wide text-teal-600">Career</span>
+                <span className="text-sm text-gray-400">Sep 29</span>
+              </div>
+              <h3 className="text-lg font-bold leading-snug text-gray-900">
+                Imposter Syndrome: Why You Feel Like a Fraud
+              </h3>
+              <p className="text-sm leading-relaxed text-gray-500">
+                Understanding the psychological roots of imposter feelings and evidence-based strategies to move through them.
+              </p>
+              <a href="#" className="mt-2 self-start text-sm font-medium text-gray-900 underline-offset-4 hover:underline">
+                Read More
+              </a>
+            </div>
+          </article>
+
+          {/* Card 3 - Podcast */}
+          <article className="overflow-hidden rounded-xl bg-white shadow-sm transition-shadow hover:shadow-md">
+            <div className="relative aspect-[4/3] w-full overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&q=80"
+                alt="Podcast recording setup"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              />
+              <div className="absolute inset-0 flex items-center justify-center bg-black/20">
+                <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 shadow-lg">
+                  <svg className="ml-1 h-6 w-6 text-gray-900" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div className="flex flex-col gap-3 p-6">
+              <div className="flex items-center justify-between">
+                <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-teal-600">
+                  <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+                  </svg>
+                  Podcast
+                </span>
+                <span className="text-sm text-gray-400">Nov 3</span>
+              </div>
+              <h3 className="text-lg font-bold leading-snug text-gray-900">
+                Building Resilience in Uncertain Times
+              </h3>
+              <p className="text-sm leading-relaxed text-gray-500">
+                A conversation about adaptive coping, emotional flexibility, and finding strength when the path ahead feels unclear.
+              </p>
+              <a href="#" className="mt-2 self-start text-sm font-medium text-gray-900 underline-offset-4 hover:underline">
+                Listen Now
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
   );
 }
