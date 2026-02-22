@@ -22,6 +22,9 @@ export default function Home() {
             <a href="#insights" className="text-sm font-medium text-gray-700 hover:text-gray-900">
               Insights
             </a>
+            <a href="#collaborators" className="text-sm font-medium text-gray-700 hover:text-gray-900">
+              Collaborators
+            </a>
             <a href="#contact" className="text-sm font-medium text-gray-700 hover:text-gray-900">
               Contact
             </a>
@@ -306,6 +309,137 @@ export default function Home() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Collaborators Section */}
+      <section id="collaborators" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+        <div className="mb-12">
+          <h2 className="text-3xl font-bold text-gray-900">Collaborators</h2>
+          <p className="mt-4 max-w-2xl text-gray-600">
+            Practitioners I trust and recommend for areas outside my specialization.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {/* Collaborator 1 */}
+          <article className="flex flex-col overflow-hidden rounded-xl bg-white shadow-sm transition-shadow hover:shadow-md">
+            <div className="relative aspect-square w-full overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80"
+                alt="Dr. Sarah Chen"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              />
+            </div>
+            <div className="flex flex-col gap-3 p-6">
+              <h3 className="text-lg font-bold text-gray-900">Dr. Sarah Chen</h3>
+              <p className="text-sm font-medium text-teal-600">Psychiatrist</p>
+              <p className="text-sm leading-relaxed text-gray-500">
+                Medication evaluation and psychiatric care.
+              </p>
+              <div className="mt-2 flex flex-col gap-2 border-t border-gray-100 pt-4">
+                <a href="mailto:sarah.chen@mindcare.no" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  sarah.chen@mindcare.no
+                </a>
+                <a href="tel:+4712345678" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  +47 123 45 678
+                </a>
+                <a href="https://mindcare.no" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                  </svg>
+                  mindcare.no
+                </a>
+              </div>
+            </div>
+          </article>
+
+          {/* Collaborator 2 */}
+          <article className="flex flex-col overflow-hidden rounded-xl bg-white shadow-sm transition-shadow hover:shadow-md">
+            <div className="relative aspect-square w-full overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80"
+                alt="Erik Johansen"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              />
+            </div>
+            <div className="flex flex-col gap-3 p-6">
+              <h3 className="text-lg font-bold text-gray-900">Erik Johansen</h3>
+              <p className="text-sm font-medium text-teal-600">Couples Therapist</p>
+              <p className="text-sm leading-relaxed text-gray-500">
+                Relationship and couples counseling.
+              </p>
+              <div className="mt-2 flex flex-col gap-2 border-t border-gray-100 pt-4">
+                <a href="mailto:erik@relationsterapi.no" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  erik@relationsterapi.no
+                </a>
+                <a href="tel:+4722345678" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  +47 223 45 678
+                </a>
+                <a href="https://relationsterapi.no" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                  </svg>
+                  relationsterapi.no
+                </a>
+              </div>
+            </div>
+          </article>
+
+          {/* Collaborator 3 */}
+          <article className="flex flex-col overflow-hidden rounded-xl bg-white shadow-sm transition-shadow hover:shadow-md">
+            <div className="relative aspect-square w-full overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80"
+                alt="Maria Lindqvist"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              />
+            </div>
+            <div className="flex flex-col gap-3 p-6">
+              <h3 className="text-lg font-bold text-gray-900">Maria Lindqvist</h3>
+              <p className="text-sm font-medium text-teal-600">Child &amp; Adolescent Psychologist</p>
+              <p className="text-sm leading-relaxed text-gray-500">
+                Specialized therapy for children and teens.
+              </p>
+              <div className="mt-2 flex flex-col gap-2 border-t border-gray-100 pt-4">
+                <a href="mailto:maria@barnepsykolog.no" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  maria@barnepsykolog.no
+                </a>
+                <a href="tel:+4733456789" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  +47 334 56 789
+                </a>
+                <a href="https://barnepsykolog.no" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600">
+                  <svg className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                  </svg>
+                  barnepsykolog.no
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
     </div>
