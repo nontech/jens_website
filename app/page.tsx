@@ -16,6 +16,9 @@ export default function Home() {
             <a href="#about" className="text-sm font-medium text-gray-700 hover:text-gray-900">
               About
             </a>
+            <a href="#treatment-areas" className="text-sm font-medium text-gray-700 hover:text-gray-900">
+              Treatment Areas
+            </a>
             <a href="#approaches" className="text-sm font-medium text-gray-700 hover:text-gray-900">
               Approaches
             </a>
@@ -216,6 +219,79 @@ export default function Home() {
               </a>
             </div>
           </article>
+        </div>
+      </section>
+
+      {/* Treatment Areas Section */}
+      <section id="treatment-areas" className="border-t border-gray-100 bg-white py-20">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mb-16 text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Treatment Areas</h2>
+            <p className="mt-4 max-w-2xl mx-auto text-gray-600">
+              Specialized support for the challenges that affect your daily life and well-being.
+            </p>
+          </div>
+          <div className="space-y-8">
+            {/* Depression */}
+            <article className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-md transition-all duration-300 hover:shadow-xl lg:flex-row">
+              <div className="relative h-64 w-full shrink-0 lg:h-auto lg:w-5/12">
+                <Image
+                  src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=800&q=85"
+                  alt="Hope and healing"
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-teal-900/20 to-transparent lg:from-transparent" aria-hidden />
+              </div>
+              <div className="flex flex-1 flex-col justify-center bg-gradient-to-br from-teal-800 to-teal-900 p-8 lg:p-10">
+                <h3 className="text-2xl font-bold text-white lg:text-3xl">Depression</h3>
+                <p className="mt-4 text-base leading-relaxed text-teal-50/95 lg:text-lg">
+                  Do you find that your days feel heavy and joyless? Severe depression can make it difficult to function both at work and at home, and life can feel meaningless. We offer hope through new treatment methods that can give you back the joy of life.
+                </p>
+              </div>
+            </article>
+
+            {/* Anxiety - reversed layout */}
+            <article className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-md transition-all duration-300 hover:shadow-xl lg:flex-row-reverse">
+              <div className="relative h-64 w-full shrink-0 lg:h-auto lg:w-5/12">
+                <Image
+                  src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=800&q=85"
+                  alt="Calm and peace"
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-l from-teal-900/20 to-transparent lg:from-transparent" aria-hidden />
+              </div>
+              <div className="flex flex-1 flex-col justify-center bg-gradient-to-br from-teal-800 to-teal-900 p-8 lg:p-10">
+                <h3 className="text-2xl font-bold text-white lg:text-3xl">Anxiety</h3>
+                <p className="mt-4 text-base leading-relaxed text-teal-50/95 lg:text-lg">
+                  Are you suffering from persistent anxiety, fear, or panic attacks? Anxiety disorders can prevent you from living life to the fullest. Our treatments can reduce your anxiety levels and give you back your peace and freedom.
+                </p>
+              </div>
+            </article>
+
+            {/* Trauma */}
+            <article className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-md transition-all duration-300 hover:shadow-xl lg:flex-row">
+              <div className="relative h-64 w-full shrink-0 lg:h-auto lg:w-5/12">
+                <Image
+                  src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=85"
+                  alt="Healing and growth"
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-teal-900/20 to-transparent lg:from-transparent" aria-hidden />
+              </div>
+              <div className="flex flex-1 flex-col justify-center bg-gradient-to-br from-teal-800 to-teal-900 p-8 lg:p-10">
+                <h3 className="text-2xl font-bold text-white lg:text-3xl">Trauma</h3>
+                <p className="mt-4 text-base leading-relaxed text-teal-50/95 lg:text-lg">
+                  Have you experienced something traumatic that still affects you? PTSD can cause intrusive memories and constant alertness. We can help you reduce your symptoms and take back control of your life.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
